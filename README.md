@@ -184,14 +184,13 @@ pytest -v
 
 ## Team Members & Contributions
 
-*Update this table with each team member's verified GitHub username and commit contributions as each member pushes their commits:*
+**Team `status_200`** — IIITDM Kurnool | Samsung Innovation Campus (Data Science Case Study)
 
-| Team Member | GitHub Handle | Role / Area |
-|---|---|---|
-| *Member 1* | `@peddusreekanthreddy7` | Project Lead, Dashboard & Integration |
-| *Member 2* | *TBD* | Data Preprocessing & Quality |
-| *Member 3* | *TBD* | Exploratory Data Analysis & Charts |
-| *Member 4* | *TBD* | Statistical Analysis & Documentation |
+| Team Member | Roll No. | GitHub Handle | Role / Area |
+|---|---|---|---|
+| Peddu Sreekanth Reddy | `124me0020` | `@peddusreekanthreddy7` | Architecture, Streamlit Dashboard (`app.py`), GitHub Integration |
+| Bakki Tejaswini | `125ad0055` | `@Tejaswinibakki` | Data Preprocessing (`src/preprocessing.py`), Visualizations (`src/visualizations.py`) |
+| Khushi | `125AD0029` | `@khushi-gitx19` | Statistical Analysis (`src/statistics.py`), Insights (`src/insights.py`), Reports |
 
 ---
 

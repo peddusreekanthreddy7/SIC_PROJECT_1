@@ -120,8 +120,8 @@ def build_deck() -> Path:
     mtf = meta.text_frame
     mtf.word_wrap = True
     for line in [
-        "Course Case Study Assignment (26 Nov – 1 Dec Curriculum)",
-        "Team Members: Peddu Sreekanth Reddy & Team (Update Roll Numbers & Institution)",
+        "IIITDM Kurnool  |  Samsung Innovation Campus — Data Science Case Study",
+        "Team status_200: Bakki Tejaswini (125ad0055) • Khushi (125AD0029) • Peddu Sreekanth Reddy (124me0020)",
         "Repository: github.com/peddusreekanthreddy7/SIC_PROJECT_1",
     ]:
         mp = mtf.add_paragraph()
@@ -319,15 +319,13 @@ def build_deck() -> Path:
 
     # Slide 11 — Individual Contributions
     s11 = prs.slides.add_slide(blank)
-    _add_header(s11, "Individual Contributions", "Aligned with repository modules and commit ownership")
+    _add_header(s11, "Individual Contributions", "Team status_200 — three contributors, one shared platform")
     _add_bullets(
         s11, 0.7, 1.5, 11.8, 5.0,
         [
-            ("Peddu Sreekanth Reddy (@peddusreekanthreddy7)", "Project architecture, Streamlit dashboard integration (app.py), repository setup, and final validation."),
-            ("Data Engineering Module (src/preprocessing.py)", "Schema/domain validation, mode imputation, IQR outlier detection, and data quality reporting."),
-            ("EDA & Visualization Module (src/visualizations.py, notebooks/)", "14+ annotated Matplotlib charts, Jupyter EDA notebook, and EDA findings report."),
-            ("Statistical & Insights Module (src/statistics.py, src/insights.py)", "Descriptive statistics, Shapiro-Wilk, Mann-Whitney U, Welch t-test, Chi-square, and dynamic insights engine."),
-            ("Note for Submission", "Each team member should push authentic commits from their own GitHub account matching their assigned module."),
+            ("Peddu Sreekanth Reddy (124me0020 | @peddusreekanthreddy7)", "Project architecture, Streamlit dashboard (app.py), GitHub integration, and end-to-end validation."),
+            ("Bakki Tejaswini (125ad0055 | @Tejaswinibakki)", "Data preprocessing pipeline (src/preprocessing.py), quality validation, and exploratory visualizations (src/visualizations.py)."),
+            ("Khushi (125AD0029 | @khushi-gitx19)", "Statistical analysis engine (src/statistics.py), automated insights (src/insights.py), EDA notebook, and technical reports."),
         ],
         font_size=15,
     )
