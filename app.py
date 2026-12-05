@@ -64,10 +64,20 @@ st.markdown(
     }}
     .finding-card {{
         background-color: #F7F9FC;
+        color: #1F2937;
         border-left: 4px solid {TEAL};
         padding: 0.9rem 1.1rem;
         border-radius: 6px;
         margin-bottom: 0.75rem;
+    }}
+    .finding-card strong {{
+        color: {NAVY};
+    }}
+    .finding-card span {{
+        color: #1F2937;
+    }}
+    .finding-card small {{
+        color: #4B5563;
     }}
     .finding-cat {{
         font-size: 0.78rem;
